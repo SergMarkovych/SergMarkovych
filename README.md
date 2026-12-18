@@ -19,7 +19,7 @@ I'm interested in applying AI to software engineering while keeping execution ob
 ## Engineering experience
 
 - Designed and developed multi-tenant SaaS backend APIs, business workflows, and integrations in C# and ASP.NET Core.
-- Automated Azure infrastructure provisioning, reducing client environment setup from about 4 hours to 1.5 hours.
+- Automated Azure infrastructure provisioning, reducing client environment setup from days to hours.
 - Built event-driven processing with Azure Functions and Azure Service Bus.
 - Developed configurable workflow components that shortened delivery of selected workflows from weeks to days.
 - Modernized .NET applications, shared packages, database access, and CI/CD pipelines.
